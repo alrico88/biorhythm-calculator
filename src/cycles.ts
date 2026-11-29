@@ -1,8 +1,8 @@
-import { calcPercent } from 'math-helper-functions';
-import { CYCLE_REPEAT_DAYS } from './constants';
-import { getDifferenceInDays } from './dates';
-import { DayFinder } from './finder';
-import type { BiorhythmType } from './types';
+import { calcPercent } from "math-helper-functions";
+import { CYCLE_REPEAT_DAYS } from "./constants";
+import { getDifferenceInDays } from "./dates";
+import { DayFinder } from "./finder";
+import type { BiorhythmType } from "./types";
 
 /**
  * Gets the "full cycle" status based on birth date and desired date

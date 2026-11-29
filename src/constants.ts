@@ -1,9 +1,9 @@
 export const CYCLE_REPEAT_DAYS = 21252;
 
 export const BIORHYTHMS = {
-  physical: 'physical',
-  emotional: 'emotional',
-  intellectual: 'intellectual',
+  physical: "physical",
+  emotional: "emotional",
+  intellectual: "intellectual",
 };
 
 export const CYCLE_LENGTHS = {
