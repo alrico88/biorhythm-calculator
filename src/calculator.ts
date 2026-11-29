@@ -1,9 +1,7 @@
-import numberHelperFunctions from 'number-helper-functions';
-import { CYCLE_LENGTHS } from './constants';
-import { getDateRange, getDifferenceInDays } from './dates';
-import type { BiorhythmRangeResult, BiorhythmResult } from './types';
-
-const { processNumber: round } = numberHelperFunctions;
+import { processNumber as round } from "number-helper-functions";
+import { CYCLE_LENGTHS } from "./constants";
+import { getDateRange, getDifferenceInDays } from "./dates";
+import type { BiorhythmRangeResult, BiorhythmResult } from "./types";
 
 /**
  * Creates a biorhythm calculator based on the days passed since birth

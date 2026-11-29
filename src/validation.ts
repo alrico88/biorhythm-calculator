@@ -1,5 +1,5 @@
-import { BIORHYTHMS } from './constants';
-import type { BiorhythmType } from './types';
+import { BIORHYTHMS } from "./constants";
+import type { BiorhythmType } from "./types";
 
 /**
  * Checks if desired value is valid
@@ -8,7 +8,7 @@ import type { BiorhythmType } from './types';
  */
 export function checkDesiredValue(desiredValue: number): void {
   if (!Number.isFinite(desiredValue) || desiredValue < -1 || desiredValue > 1) {
-    throw new RangeError('Desired value should be a finite number between -1 and 1');
+    throw new RangeError("Desired value should be a finite number between -1 and 1");
   }
 }
 

@@ -1,4 +1,4 @@
-import { addDays, differenceInDays, subDays } from 'date-fns';
+import { addDays, differenceInDays, subDays } from "date-fns";
 
 /**
  * Calculates difference in days between two dates

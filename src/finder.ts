@@ -1,8 +1,8 @@
-import { calculateBiorhythm } from './calculator';
-import { CYCLE_REPEAT_DAYS, VALUES } from './constants';
-import { getNextDay, getPreviousDay } from './dates';
-import type { BiorhythmType } from './types';
-import { checkBiorhythmType, checkDesiredValue } from './validation';
+import { calculateBiorhythm } from "./calculator";
+import { CYCLE_REPEAT_DAYS, VALUES } from "./constants";
+import { getNextDay, getPreviousDay } from "./dates";
+import type { BiorhythmType } from "./types";
+import { checkBiorhythmType, checkDesiredValue } from "./validation";
 
 /**
  * DayFinder class

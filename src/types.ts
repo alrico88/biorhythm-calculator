@@ -1,4 +1,4 @@
-export type BiorhythmType = keyof typeof import('./constants').BIORHYTHMS;
+export type BiorhythmType = keyof typeof import("./constants").BIORHYTHMS;
 
 export interface BiorhythmResult {
   physical: number;
